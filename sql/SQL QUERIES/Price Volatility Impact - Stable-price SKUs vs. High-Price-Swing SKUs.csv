@@ -1,0 +1,5 @@
+price_volatility_band,store_sku_count,avg_price_spread,avg_sell_through_pct,avg_revenue_per_store_sku
+"1. Fixed Price ($0.00 spread)",8300,0.00,36.16,"$3,585.79"
+"2. Low Volatility ($0.01 - $1.00)",17157,0.39,43.60,"$7,099.02"
+"3. Moderate Volatility ($1.01 - $3.00)",4085,1.70,35.22,"$8,186.36"
+"4. High Volatility (> $3.00 spread)",948,5.19,26.32,"$6,937.17"

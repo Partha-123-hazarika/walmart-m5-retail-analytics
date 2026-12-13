@@ -1,0 +1,4 @@
+abc_tier,sku_count,pct_of_catalog,tier_revenue,pct_of_total_revenue
+"Class A (Top 80% Rev)",1268,41.59,"&153,250,214.97",79.99
+"Class B (Next 15% Rev)",924,30.31,"&28,748,079.15",15.01
+"Class C (Bottom 5% Rev)",857,28.11,"&9,579,251.91",5.00

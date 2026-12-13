@@ -1,0 +1,5 @@
+is_weekend,is_snap_day,day_segment,calendar_days,avg_daily_enterprise_rev,avg_daily_enterprise_units
+1,0,"Regular Weekdend",482,89552.34,31015
+1,1,"SNAP + Weekend Combined",275,84659.34,29556
+0,0,"Regular Weekday",1203,66905.86,23364
+0,1,"SNAP Weekday",685,65174.08,22984

@@ -1,0 +1,31 @@
+event_name_1,event_type_1,occurrences,avg_event_daily_rev,baseline_daily_rev,revenue_lift_pct
+OrthodoxEaster,Religious,5,123951.12,99041.43,25.15
+LaborDay,National,5,117817.11,99041.43,18.96
+SuperBowl,Sporting,6,117171.27,99041.43,18.31
+Easter,Cultural,5,114912.93,99041.43,16.03
+"Pesach End",Religious,6,105853.95,99041.43,6.88
+"Mother's day",Cultural,6,105773.17,99041.43,6.80
+"Purim End",Religious,6,104491.50,99041.43,5.50
+ColumbusDay,National,5,102005.67,99041.43,2.99
+PresidentsDay,National,6,100978.06,99041.43,1.96
+"Cinco De Mayo",Cultural,5,100445.96,99041.43,1.42
+"Father's day",Cultural,4,100170.42,99041.43,1.14
+VeteransDay,National,5,100151.73,99041.43,1.12
+"Eid al-Fitr",Religious,5,98843.23,99041.43,-0.20
+EidAlAdha,Religious,5,98610.02,99041.43,-0.44
+MartinLutherKingDay,National,5,98430.66,99041.43,-0.62
+ValentinesDay,Cultural,6,97386.69,99041.43,-1.67
+StPatricksDay,Cultural,6,97376.22,99041.43,-1.68
+"Chanukah End",Religious,5,97047.46,99041.43,-2.01
+"Ramadan starts",Religious,5,96548.19,99041.43,-2.52
+MemorialDay,National,5,95653.59,99041.43,-3.42
+OrthodoxChristmas,Religious,5,94998.88,99041.43,-4.08
+NBAFinalsEnd,Sporting,5,93621.32,99041.43,-5.47
+IndependenceDay,National,5,91692.03,99041.43,-7.42
+LentStart,Religious,6,88474.62,99041.43,-10.67
+NBAFinalsStart,Sporting,5,88339.21,99041.43,-10.81
+Halloween,Cultural,5,87379.94,99041.43,-11.77
+LentWeek2,Religious,6,85354.84,99041.43,-13.82
+NewYear,National,5,74956.46,99041.43,-24.32
+Thanksgiving,National,5,58332.07,99041.43,-41.10
+Christmas,National,5,30.28,99041.43,-99.97

@@ -1,0 +1,4 @@
+table_name,loaded_rows,total_units,gross_revenue
+facto_daily_dept_sales,135870,66927173,191577546.04
+dim_store_sku_performance,30490,66927173,191577546.03
+fact_monthly_category_sales,4550,66927173,191577546.38

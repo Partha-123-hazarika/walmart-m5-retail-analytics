@@ -1,0 +1,4 @@
+category,active_stores,total_units_sold,gross_revenue,revenue_share_pct,units_share_pct,realized_avg_unit_price
+FOODS,10,"45,922,427","$111,140,025.63",58.01,68.62,2.42
+HOUSEHOLD,10,"14,764,090","$57,115,876.46",29.81,22.06,3.87
+HOBBIES,10,"6,240,656","$23,321,644.29",12.17,9.32,3.74

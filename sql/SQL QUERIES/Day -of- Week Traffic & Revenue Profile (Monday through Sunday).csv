@@ -1,0 +1,8 @@
+weekday,day_count,avg_daily_revenue,avg_daily_units,avg_stockout_rate_pct,weekday_index
+Friday,277,97667.36,34357,62.29,98.97
+Monday,277,94861.56,32995,63.42,96.13
+Saturday,278,119219.62,41706,58.70,120.82
+Sunday,278,119793.14,41304,59.38,121.40
+Thursday,277,86312.16,30321,64.63,87.47
+Tuesday,277,86966.46,30500,64.66,88.13
+Wednesday,277,85932.54,30130,64.68,87.08

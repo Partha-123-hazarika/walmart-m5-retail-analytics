@@ -1,0 +1,6 @@
+event_type_1,total_days,avg_daily_revenue,non_event_baseline_rev,lift_vs_baseline_pct
+Sporting,16,100801.89,99041.43,1.78
+Cultural,37,100475.47,99041.43,1.45
+Religious,54,99167.48,99041.43,0.13
+"No Event",1783,99041.43,99041.43,0.00
+National,51,84337.58,99041.43,-14.85
